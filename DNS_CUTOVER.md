@@ -37,6 +37,12 @@ curl -I https://hotchilianalytics.github.io/investitnow-site/
 
 ## Pre-cutover preview
 
-Until DNS is updated, preview at:
+GitHub Pages **301-redirects** `hotchilianalytics.github.io/investitnow-site/` to
+`http://www.investitnow.co/`. Until DNS is cut over, that redirect lands on the old
+Webflow host (404). After DNS points to GitHub, both URLs will serve the new site.
 
-**https://hotchilianalytics.github.io/investitnow-site/**
+Until then, preview locally:
+
+```bash
+cd investitnow-site && python3 -m http.server 8080
+```
